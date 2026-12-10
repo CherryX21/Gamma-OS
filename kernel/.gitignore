@@ -2,3 +2,5 @@ build/
 build-test/
 iso_root/
 iso_test/
+.direnv/
+.envrc
